@@ -4,3 +4,8 @@
 
 # builds exportados
 build/
+
+# executáveis exportados
+*.exe
+*.pck
+*.zip
